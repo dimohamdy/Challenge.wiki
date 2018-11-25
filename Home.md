@@ -25,3 +25,8 @@ I simulate "Droid Communication System" with SimulatorManager Class that simulat
  4-if the droid detect R2D2 the system search in android list about nearest one and move it to the sector to validate the exit of R2D2
 
 
+![Localize](https://github.com/dimohamdy/Challenge/blob/master/Screen/screen1.png)
+![Localize](https://github.com/dimohamdy/Challenge/blob/master/Screen/screen2.png)
+![Localize](https://github.com/dimohamdy/Challenge/blob/master/Screen/screen3.png)
+
+
